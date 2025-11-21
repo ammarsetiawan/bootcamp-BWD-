@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            filter: box-shadow(4px 30px rgba(0, 0, 0, 0.1));
+        }
+    </style>
+</head>
+
+<body>
+
+</body>
+<script>
+    const img = document.createElement('img');
+    img.src = "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png"
+    img.alt = 'Gambar Ammar';
+    img.style.width = '200px';
+    img.style.opacity = '0';
+    img.style.height = '200px';
+    img.style.borderRadius = '40%';
+    img.style.border = '2px solid white';
+    img.style.objectFit = 'cover';
+
+    document.body.appendChild(img);
+
+    //hello word
+
+    const element = document.createElement('div');
+    element.textContent = "Hello word";
+
+    element.className = "container";
+    element.style.color = "white";
+    element.style.fonSize = "34px";
+    element.style.padding = "20px";
+    element.style.bacgroundColor = "rgba(255, 255, 255, 0.1)";
+    element.style.textAlign = "center";
+    element.style.fontweight = "bold";
+    element.style.boxShadow = "0 5px 15px rgba(0, 0, 0, 0.3)";
+    element.style.border = "1px solid rgba(255, 255, 255, 0.2)";
+
+    document.body.appendChild(element);
+
+    //nama
+
+    const nameElement = document.createElement('h1');
+    nameElement.textContent = "perkenalkan";
+
+    nameElement.style.color = 'white';
+    nameElement.style.padding = '15px 30px';
+    nameElement.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+    nameElement.style.borderRadius = '8px';
+    nameElement.style.backdropFilter = 'blur(10px)';
+
+    document.body.appendChild(nameElement);
+
+    //button
+
+    const button = document.createElement('button');
+    button.textContent = 'Click Me!';
+
+    button.style.padding = '12px 24px';
+    button.style.fontSize = '18px';
+    button.style.backgroundColor = '#fff';
+    button.style.color = '#667eea';
+    button.style.border = 'none';
+    button.style.borderRadius = '8px';
+    button.style.cursor = 'pointer';
+    button.style.fontWeight = 'bold';
+    button.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.2)';
+    button.style.transition = 'transform 0.2s';
+
+    button.addEventListener('mouseover', () => {
+        button.style.transform = 'scale(1.05)';
+        button.style.transform = 'translateY(-5px)';
+    });
+
+    button.addEventListener('mouseleave', () => {
+        button.style.transform = 'scale(1)';
+    });
+
+    button.addEventListener('click', () => {
+        element.textContent = 'udah di klik';
+        button.textContent = 'klik';
+
+        nameElement.textContent = "namaku Ammar Bassam Setiawan";
+        element.style.backgroundColor = 'orange';
+        element.style.borderRadius = '20px'
+        button.style.opacity = '0.2';
+        button.style.transition = 'ease-in-out 0.8s'
+        img.style.transition = 'ease-in-out 8s'
+        element.style.transition = 'ease-in-out 0.9s'
+        img.style.opacity = '1 '
+        img.style.backgroundColor = 'rgba(255, 255, 255, 0.2)';
+    });
+
+
+    document.body.appendChild(button);
+
+
+
+
+
+</script>
+
+
+</html>
